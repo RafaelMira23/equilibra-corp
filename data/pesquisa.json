@@ -1,0 +1,14 @@
+{
+  "periodo": "2026-05",
+  "participantes": 47,
+  "pergunta": "O que mais afeta sua saúde mental?",
+  "multiplasRespostas": true,
+  "respostas": [
+    { "categoria": "Ansiedade / preocupação", "pessoas": 35 },
+    { "categoria": "Trabalho / estudo", "pessoas": 25 },
+    { "categoria": "Problemas financeiros", "pessoas": 21 },
+    { "categoria": "Relacionamentos", "pessoas": 14 },
+    { "categoria": "Falta de tempo", "pessoas": 14 },
+    { "categoria": "Outros", "pessoas": 5 }
+  ]
+}

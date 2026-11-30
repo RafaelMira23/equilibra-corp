@@ -51,4 +51,22 @@
       activateTab(tabs[target], true);
     });
   });
+
+  const chartUnit = document.querySelector('[data-chart-unit]');
+  const chartValues = Array.from(document.querySelectorAll('[data-chart-value]'), element => ({
+    element,
+    percentual: element.textContent,
+    pessoas: Number(element.dataset.pessoas),
+  }));
+
+  function updateChartUnit() {
+    const showPeople = chartUnit.value === 'pessoas';
+    for (const { element, percentual, pessoas } of chartValues) {
+      element.textContent = showPeople ? `${pessoas} ${pessoas === 1 ? 'pessoa' : 'pessoas'}` : percentual;
+    }
+  }
+
+  chartUnit.addEventListener('change', updateChartUnit);
+  updateChartUnit();
+  chartUnit.closest('label').hidden = false;
 })();

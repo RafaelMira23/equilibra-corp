@@ -79,17 +79,49 @@
 
     <section id="pesquisa" class="section research" aria-labelledby="research-title">
       <div class="container research-grid">
-        <div class="research-copy"><p class="eyebrow">03 / ESCUTAR É O PRIMEIRO PASSO</p><h2 id="research-title">Por trás dos dados,<br><em>existem pessoas.</em></h2><p>Na nossa pesquisa de saúde e bem-estar, perguntamos o que mais afeta a saúde mental de quem participou. As respostas ajudam a orientar as ações do projeto.</p><div class="research-sample"><strong>47</strong><span>pessoas ouvidas<br><small>Pesquisa Equilibra Corp. · Maio de 2026</small></span></div><a class="research-link" href="#iniciativas">Como essa escuta vira ação <span aria-hidden="true">↗</span></a></div>
-        <div class="research-chart"><div class="chart-eyebrow"><span>PESQUISA DE CAMPO</span><span>2026</span></div><h3>O que mais afeta sua saúde mental?</h3><p class="chart-caption">Percentual entre as 47 pessoas participantes</p>
-          <div class="chart-bars" role="img" aria-label="Ansiedade ou preocupação: 74,5%, 35 pessoas. Trabalho ou estudo: 53,2%, 25 pessoas. Problemas financeiros: 44,7%, 21 pessoas. Relacionamentos: 29,8%, 14 pessoas. Falta de tempo: 29,8%, 14 pessoas. Outros: 10,6%, 5 pessoas.">
-            <div class="bar-row"><div><span>Ansiedade / preocupação</span><strong>74,5%</strong></div><div class="bar-track"><span class="bar-fill bar-coral" style="--value:74.5%"></span></div></div>
-            <div class="bar-row"><div><span>Trabalho / estudo</span><strong>53,2%</strong></div><div class="bar-track"><span class="bar-fill" style="--value:53.2%"></span></div></div>
-            <div class="bar-row"><div><span>Problemas financeiros</span><strong>44,7%</strong></div><div class="bar-track"><span class="bar-fill" style="--value:44.7%"></span></div></div>
-            <div class="bar-row"><div><span>Relacionamentos</span><strong>29,8%</strong></div><div class="bar-track"><span class="bar-fill" style="--value:29.8%"></span></div></div>
-            <div class="bar-row"><div><span>Falta de tempo</span><strong>29,8%</strong></div><div class="bar-track"><span class="bar-fill" style="--value:29.8%"></span></div></div>
-            <div class="bar-row"><div><span>Outros</span><strong>10,6%</strong></div><div class="bar-track"><span class="bar-fill" style="--value:10.6%"></span></div></div>
+        <div class="research-copy"><p class="eyebrow">03 / ESCUTAR É O PRIMEIRO PASSO</p><h2 id="research-title">Por trás dos dados,<br><em>existem pessoas.</em></h2><p>Na nossa pesquisa de saúde e bem-estar, perguntamos o que mais afeta a saúde mental de quem participou. As respostas ajudam a orientar as ações do projeto.</p><!-- pesquisa:amostra:inicio --><div class="research-sample"><strong>47</strong><span>pessoas ouvidas<br><small>Pesquisa Equilibra Corp. · maio de 2026</small></span></div><!-- pesquisa:amostra:fim --><a class="research-link" href="#iniciativas">Como essa escuta vira ação <span aria-hidden="true">↗</span></a></div>
+        <div class="research-chart" aria-labelledby="chart-title">
+          <!-- pesquisa:grafico:inicio -->
+          <div class="chart-eyebrow"><span>PESQUISA DE CAMPO</span><span>2026</span></div>
+          <h3 id="chart-title">O que mais afeta sua saúde mental?</h3>
+          <p class="chart-caption">Base de cálculo de 47 participantes</p>
+          <div class="chart-tools">
+            <label class="chart-unit" hidden>Exibir em
+              <select aria-controls="chart-bars" data-chart-unit>
+                <option value="percentual">Porcentagem</option>
+                <option value="pessoas">Número de pessoas</option>
+              </select>
+            </label>
+            <a href="data/pesquisa-bem-estar.csv" download>Baixar dados (CSV)</a>
           </div>
+          <ul id="chart-bars" class="chart-bars" role="list">
+            <li class="bar-row">
+              <div><span>Ansiedade / preocupação</span><strong data-chart-value data-pessoas="35">74,5%</strong></div>
+              <div class="bar-track" aria-hidden="true"><span class="bar-fill bar-coral" style="--value:74.5%"></span></div>
+            </li>
+            <li class="bar-row">
+              <div><span>Trabalho / estudo</span><strong data-chart-value data-pessoas="25">53,2%</strong></div>
+              <div class="bar-track" aria-hidden="true"><span class="bar-fill" style="--value:53.2%"></span></div>
+            </li>
+            <li class="bar-row">
+              <div><span>Problemas financeiros</span><strong data-chart-value data-pessoas="21">44,7%</strong></div>
+              <div class="bar-track" aria-hidden="true"><span class="bar-fill" style="--value:44.7%"></span></div>
+            </li>
+            <li class="bar-row">
+              <div><span>Relacionamentos</span><strong data-chart-value data-pessoas="14">29,8%</strong></div>
+              <div class="bar-track" aria-hidden="true"><span class="bar-fill" style="--value:29.8%"></span></div>
+            </li>
+            <li class="bar-row">
+              <div><span>Falta de tempo</span><strong data-chart-value data-pessoas="14">29,8%</strong></div>
+              <div class="bar-track" aria-hidden="true"><span class="bar-fill" style="--value:29.8%"></span></div>
+            </li>
+            <li class="bar-row">
+              <div><span>Outros</span><strong data-chart-value data-pessoas="5">10,6%</strong></div>
+              <div class="bar-track" aria-hidden="true"><span class="bar-fill" style="--value:10.6%"></span></div>
+            </li>
+          </ul>
           <p class="chart-note">Fonte: pesquisa própria, maio de 2026. A pergunta permitia múltiplas respostas. Os resultados descrevem este grupo e não representam toda a população.</p>
+          <!-- pesquisa:grafico:fim -->
         </div>
       </div>
     </section>
